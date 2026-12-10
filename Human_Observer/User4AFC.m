@@ -164,6 +164,7 @@ Table = Table(randperm(size(Table, 1)), :);
 %         Table = Table(randperm(size(Table, 1)), :);
 %     end
 
+mkdir("Results\")
 save(['Results\' handles.user '_Study1.mat'],'Table');
 handles.current=1;
 % end
